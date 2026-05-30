@@ -3,7 +3,6 @@
 Lowest Price TRON Energy Rental. **Save 90% on TRX/USDT transfer fees.**
 
 [![Website](https://img.shields.io/badge/Web-PowerLink.bot-10b981?style=flat-square)](https://powerlink.bot)
-[![Telegram Bot](https://img.shields.io/badge/Bot-%40TRX0017Robot-26A5E4?style=flat-square&logo=telegram)](https://t.me/TRX0017Robot)
 ![TRON](https://img.shields.io/badge/TRON-Energy_Rental-FF0013?style=flat-square&logo=tron)
 
 ---
@@ -18,19 +17,18 @@ Lowest Price TRON Energy Rental. **Save 90% on TRX/USDT transfer fees.**
 
 ## 🛠 How It Works
 
-1. Open the Telegram bot → [@TRX0017Robot](https://t.me/TRX0017Robot)
-2. Select energy amount (1-10+ transactions)
-3. Pay via TRX or USDT
-4. Energy delivered within **3 seconds**
+1. Visit [powerlink.bot](https://powerlink.bot) and select your energy amount
+2. Pay via TRX or USDT
+3. Energy delivered within **3 seconds**
 
 ## 📊 Pricing
 
 | Plan | Price | Delivery |
 |------|-------|----------|
 | 1 tx  | 2 TRX | Instant |
-| 2 tx  | 4 TRX   | Instant |
-| 5 tx  | 10 TRX| Instant |
-| 10 tx | 20 TRX  | Instant |
+| 2 tx  | 4 TRX | Instant |
+| 5 tx  | 10 TRX | Instant |
+| 10 tx | 20 TRX | Instant |
 
 > *Prices fluctuate with TRX market — check live rates at [powerlink.bot](https://powerlink.bot)*
 
@@ -41,13 +39,11 @@ Lowest Price TRON Energy Rental. **Save 90% on TRX/USDT transfer fees.**
 - Earn commissions on every transaction
 - 24h auto settlement
 
-[Contact us](https://t.me/klhtz) to activate your agent account.
+Contact via [powerlink.bot](https://powerlink.bot) to activate your agent account.
 
 ## 🔗 Links
 
 - **Website**: [powerlink.bot](https://powerlink.bot)
-- **Telegram Bot**: [@TRX0017Robot](https://t.me/TRX0017Robot)
-- **Contact**: [@klhtz](https://t.me/klhtz)
 
 ## 📜 License
 
