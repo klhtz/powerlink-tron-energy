@@ -10,7 +10,7 @@ Lowest Price TRON Energy Rental. **Save 90% on TRX/USDT transfer fees.**
 
 ## 🚀 Features
 
-- **Lowest Price** — Energy rental from **2.5 TRX/tx**, 90% cheaper than official staking
+- **Lowest Price** — Energy rental from **2 TRX/tx**, 90% cheaper than official staking
 - **3s Instant Delivery** — Pay & receive instantly, fully automated 24/7
 - **No Staking Required** — No TRX locked, no waiting period
 - **Multiple Payment Methods** — TRX & USDT(TRC20) supported
@@ -27,9 +27,9 @@ Lowest Price TRON Energy Rental. **Save 90% on TRX/USDT transfer fees.**
 
 | Plan | Price | Delivery |
 |------|-------|----------|
-| 1 tx  | 2.5 TRX | Instant |
+| 1 tx  | 2 TRX | Instant |
 | 2 tx  | 5 TRX   | Instant |
-| 5 tx  | 12.5 TRX| Instant |
+| 5 tx  | 12 TRX| Instant |
 | 10 tx | 25 TRX  | Instant |
 
 > *Prices fluctuate with TRX market — check live rates at [powerlink.bot](https://powerlink.bot)*
