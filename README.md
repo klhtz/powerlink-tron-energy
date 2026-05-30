@@ -28,9 +28,9 @@ Lowest Price TRON Energy Rental. **Save 90% on TRX/USDT transfer fees.**
 | Plan | Price | Delivery |
 |------|-------|----------|
 | 1 tx  | 2 TRX | Instant |
-| 2 tx  | 5 TRX   | Instant |
-| 5 tx  | 12 TRX| Instant |
-| 10 tx | 25 TRX  | Instant |
+| 2 tx  | 4 TRX   | Instant |
+| 5 tx  | 10 TRX| Instant |
+| 10 tx | 20 TRX  | Instant |
 
 > *Prices fluctuate with TRX market — check live rates at [powerlink.bot](https://powerlink.bot)*
 
